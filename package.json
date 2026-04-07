@@ -1,0 +1,70 @@
+{
+  "name": "portal-sign-alloy",
+  "author": "JPlexer",
+  "version": "1.0.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Portal",
+    "uuid": "901d9032-7f65-4056-848e-f3c35e5ebdd2",
+    "projectType": "moddable",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "emery"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "messageKeys": [
+      "dummy"
+    ],
+    "resources": {
+      "media": [
+        { "type": "bitmap", "name": "DIGIT_0", "file": "images/0.png" },
+        { "type": "bitmap", "name": "DIGIT_1", "file": "images/1.png" },
+        { "type": "bitmap", "name": "DIGIT_2", "file": "images/2.png" },
+        { "type": "bitmap", "name": "DIGIT_3", "file": "images/3.png" },
+        { "type": "bitmap", "name": "DIGIT_4", "file": "images/4.png" },
+        { "type": "bitmap", "name": "DIGIT_5", "file": "images/5.png" },
+        { "type": "bitmap", "name": "DIGIT_6", "file": "images/6.png" },
+        { "type": "bitmap", "name": "DIGIT_7", "file": "images/7.png" },
+        { "type": "bitmap", "name": "DIGIT_8", "file": "images/8.png" },
+        { "type": "bitmap", "name": "DIGIT_9", "file": "images/9.png" },
+        { "type": "bitmap", "name": "SMDIGIT_0", "file": "images/0s.png" },
+        { "type": "bitmap", "name": "SMDIGIT_1", "file": "images/1s.png" },
+        { "type": "bitmap", "name": "SMDIGIT_2", "file": "images/2s.png" },
+        { "type": "bitmap", "name": "SMDIGIT_3", "file": "images/3s.png" },
+        { "type": "bitmap", "name": "SMDIGIT_4", "file": "images/4s.png" },
+        { "type": "bitmap", "name": "SMDIGIT_5", "file": "images/5s.png" },
+        { "type": "bitmap", "name": "SMDIGIT_6", "file": "images/6s.png" },
+        { "type": "bitmap", "name": "SMDIGIT_7", "file": "images/7s.png" },
+        { "type": "bitmap", "name": "SMDIGIT_8", "file": "images/8s.png" },
+        { "type": "bitmap", "name": "SMDIGIT_9", "file": "images/9s.png" },
+        { "type": "bitmap", "name": "TILE_0", "file": "images/t0.png" },
+        { "type": "bitmap", "name": "TILE_1", "file": "images/t1.png" },
+        { "type": "bitmap", "name": "TILE_2", "file": "images/t2.png" },
+        { "type": "bitmap", "name": "TILE_3", "file": "images/t3.png" },
+        { "type": "bitmap", "name": "TILE_4", "file": "images/t4.png" },
+        { "type": "bitmap", "name": "TILE_5", "file": "images/t5.png" },
+        { "type": "bitmap", "name": "TILE_6", "file": "images/t6.png" },
+        { "type": "bitmap", "name": "TILE_7", "file": "images/t7.png" },
+        { "type": "bitmap", "name": "TILE_8", "file": "images/t8.png" },
+        { "type": "bitmap", "name": "TILE_9", "file": "images/t9.png" },
+        { "type": "bitmap", "name": "TILE_10", "file": "images/t10.png" },
+        { "type": "bitmap", "name": "TILE_11", "file": "images/t11.png" },
+        { "type": "bitmap", "name": "TILE_12", "file": "images/t12.png" },
+        { "type": "bitmap", "name": "TILE_13", "file": "images/t13.png" },
+        { "type": "bitmap", "name": "TILE_14", "file": "images/t14.png" },
+        { "type": "bitmap", "name": "TILE_15", "file": "images/t15.png" },
+        { "type": "bitmap", "name": "TILE_16", "file": "images/t16.png" },
+        { "type": "bitmap", "name": "TILE_17", "file": "images/t17.png" },
+        { "type": "bitmap", "name": "TILE_18", "file": "images/t18.png" },
+        { "type": "bitmap", "name": "TILE_19", "file": "images/t19.png" },
+        { "type": "bitmap", "name": "CHARGING", "file": "images/charging.png" },
+        { "type": "bitmap", "name": "DISCONNECTED", "file": "images/disconnected.png" }
+      ]
+    }
+  }
+}
